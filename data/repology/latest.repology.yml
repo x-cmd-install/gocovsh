@@ -7,7 +7,7 @@
   status: newest
   summary: "Go Coverage in your terminal: a tool for exploring Go Coverage reports from the command line \U0001F4BB"
   maintainers:
-    - jamison@aur
+    - fallback-mnt-aur@repology
   licenses:
     - GPL-3.0
 - repo: macports
@@ -47,6 +47,17 @@
   licenses:
     - GPL-3.0-only
 - repo: nix_stable_26_05
+  srcname: gocovsh
+  visiblename: gocovsh
+  version: 0.6.1
+  origversion: null
+  status: newest
+  summary: 'Go Coverage in your terminal: a tool for exploring Go Coverage reports from the command line'
+  maintainers:
+    - phanirithvij2000@gmail.com
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_26_11
   srcname: gocovsh
   visiblename: gocovsh
   version: 0.6.1
