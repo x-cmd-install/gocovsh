@@ -79,3 +79,15 @@
     - phanirithvij2000@gmail.com
   licenses:
     - GPL-3.0-only
+- repo: vaur
+  srcname: gocovsh
+  binname: gocovsh
+  visiblename: gocovsh
+  version: 0.6.1
+  origversion: 0.6.1-6
+  status: newest
+  summary: "Go Coverage in your terminal: a tool for exploring Go Coverage reports from the command line \U0001F4BB"
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - GPL-3.0

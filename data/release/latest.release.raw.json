@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1654,
       "digest": null,
-      "download_count": 2122,
+      "download_count": 2130,
       "created_at": "2022-11-17T18:25:03Z",
       "updated_at": "2022-11-17T18:25:03Z",
       "browser_download_url": "https://github.com/orlangure/gocovsh/releases/download/v0.6.1/checksums.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1186680,
       "digest": null,
-      "download_count": 145,
+      "download_count": 153,
       "created_at": "2022-11-17T18:24:58Z",
       "updated_at": "2022-11-17T18:24:59Z",
       "browser_download_url": "https://github.com/orlangure/gocovsh/releases/download/v0.6.1/gocovsh_0.6.1_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1153103,
       "digest": null,
-      "download_count": 352,
+      "download_count": 359,
       "created_at": "2022-11-17T18:24:59Z",
       "updated_at": "2022-11-17T18:24:59Z",
       "browser_download_url": "https://github.com/orlangure/gocovsh/releases/download/v0.6.1/gocovsh_0.6.1_darwin_arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1146764,
       "digest": null,
-      "download_count": 4783,
+      "download_count": 4793,
       "created_at": "2022-11-17T18:24:59Z",
       "updated_at": "2022-11-17T18:24:59Z",
       "browser_download_url": "https://github.com/orlangure/gocovsh/releases/download/v0.6.1/gocovsh_0.6.1_linux_amd64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1062724,
       "digest": null,
-      "download_count": 489,
+      "download_count": 497,
       "created_at": "2022-11-17T18:25:00Z",
       "updated_at": "2022-11-17T18:25:00Z",
       "browser_download_url": "https://github.com/orlangure/gocovsh/releases/download/v0.6.1/gocovsh_0.6.1_linux_arm64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 1208645,
       "digest": null,
-      "download_count": 104,
+      "download_count": 111,
       "created_at": "2022-11-17T18:24:58Z",
       "updated_at": "2022-11-17T18:24:58Z",
       "browser_download_url": "https://github.com/orlangure/gocovsh/releases/download/v0.6.1/gocovsh_0.6.1_windows_amd64.tar.gz"
